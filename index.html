@@ -450,8 +450,36 @@ body{
   .guide-title{ font-size:24px; }
 }
 </style>
+<style>
+/* oversea v2 2026-12-03 (指示69-12・68-3) */
+.tg{ max-width:680px; margin:0 auto 30px; padding:0 1.4rem; }
+.tg-h{ font-size:1.12rem; font-weight:400; letter-spacing:.02em; color:var(--ink); margin:0 0 .9rem; }
+.tg-list{ list-style:none; margin:0; padding:0; counter-reset:tg; }
+.tg-list li{ counter-increment:tg; position:relative; padding:.85rem 0 .85rem 2.4rem; border-bottom:1px solid var(--rule); font-size:.92rem; line-height:1.8; color:var(--ink2); }
+.tg-list li:last-child{ border-bottom:none; }
+.tg-list li::before{ content:counter(tg); position:absolute; left:0; top:.8rem; width:1.6rem; height:1.6rem; border:1px solid var(--brown); border-radius:50%; text-align:center; line-height:1.5rem; font-size:.82rem; color:var(--brown); }
+.tg-list b{ font-weight:500; color:var(--ink); }
+.faq-group{ font-family:'Jost','Helvetica Neue',sans-serif; font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:var(--brown); margin:2.2rem 0 0; padding-bottom:.4rem; border-bottom:1px solid var(--rule); }
+.faq-group:first-child{ margin-top:.6rem; }
+.faq-a a{ color:var(--brown); text-decoration:none; border-bottom:1px solid rgba(107,79,58,.3); }
+.tokyo-band{ display:none; background:#2b241e; color:#f3ece2; text-align:center; padding:12px 18px; font-size:.9rem; line-height:1.7; letter-spacing:.01em; }
+.tokyo-band a{ color:#f3ece2; border-bottom:1px solid rgba(243,236,226,.5); text-decoration:none; }
+.tokyo-band.on{ display:block; }
+</style>
 </head>
 <body>
+
+<!-- TOKYO BAND (2027-01-15〜02-08 だけ自動で出る・?preview=tokyo で確認) -->
+<div class="tokyo-band" id="tokyoBand">In Tokyo Jan 29 &ndash; Feb 8 (Ginza on weekdays, Jiyugaoka on weekends) &mdash; <a href="https://www.instagram.com/takahair_bridge/" target="_blank" rel="noopener">message us on Instagram</a>.</div>
+<script>
+(function(){
+  try{
+    var now=Date.now(), from=Date.parse('2027-01-15T00:00:00+09:00'), to=Date.parse('2027-02-09T00:00:00+09:00');
+    var pv=/[?&]preview=tokyo\b/.test(location.search);
+    if(pv || (now>=from && now<to)) document.getElementById('tokyoBand').className='tokyo-band on';
+  }catch(e){}
+})();
+</script>
 
 <!-- HERO -->
 <section class="hero">
@@ -502,6 +530,16 @@ body{
 <!-- BEFORE YOU BOOK -->
 <div class="sec-head reveal">
   <div class="sec-label">Before you book</div>
+</div>
+
+<div class="tg reveal">
+  <h2 class="tg-h">Getting your hair done in Osaka &mdash; a short guide for travelers</h2>
+  <ol class="tg-list">
+    <li><b>Before you fly</b> &mdash; Answer a few questions about your hair (free, about 3 minutes). A message is written for you.</li>
+    <li><b>Send your dates</b> &mdash; Message us on Instagram (@takahair_bridge) with your travel dates. Booking in advance is required.</li>
+    <li><b>Plan your time</b> &mdash; About 1 hour 30 minutes for a cut. About 2 hours 30 minutes for a cut and single-process color or root touch-up.</li>
+    <li><b>On the day</b> &mdash; About 5 minutes on foot from Yodoyabashi Station (淀屋橋駅) and Kitahama Station (北浜駅). Please arrive on time; your time is set aside for you alone.</li>
+  </ol>
 </div>
 
 <div class="guide reveal">
@@ -726,11 +764,9 @@ body{
   <div class="sec-label">Questions</div>
 </div>
 <div class="faq-list reveal">
+  <p class="faq-group">Your visit</p>
   <h3 class="faq-q">Is bridge an English-speaking hair salon in Osaka?</h3>
   <p class="faq-a">Yes. bridge is a one-on-one hair salon in Kitahama, Osaka, and English is fine from consultation to finish.</p>
-
-  <h3 class="faq-q">How do I book?</h3>
-  <p class="faq-a">Send your travel dates by Instagram DM (@takahair_bridge). Booking in advance is required, and we&rsquo;ll reply with a time that fits your trip.</p>
 
   <h3 class="faq-q">Is it really one-on-one?</h3>
   <p class="faq-a">Yes. One guest at a time, up to five guests a day.</p>
@@ -745,8 +781,37 @@ body{
   <h3 class="faq-q">What are your opening hours?</h3>
   <p class="faq-a">Tuesday to Saturday, 10:00&ndash;20:00. Closed on Sundays and Mondays.</p>
 
+  <p class="faq-group">Booking</p>
+  <h3 class="faq-q">How do I book?</h3>
+  <p class="faq-a">Send your travel dates by Instagram DM (@takahair_bridge). Booking in advance is required, and we&rsquo;ll reply with a time that fits your trip.</p>
+
+  <h3 class="faq-q">Can I walk in without a reservation?</h3>
+  <p class="faq-a">bridge is by appointment only, and we welcome one guest at a time. Please send your travel dates by Instagram DM (@takahair_bridge) before you come.</p>
+
+  <h3 class="faq-q">How far in advance should I book?</h3>
+  <p class="faq-a">Same-day requests are welcome when a time is open. If you can, a message by the day before is a great help.</p>
+
+  <h3 class="faq-q">Can I come in the evening?</h3>
+  <p class="faq-a">In Osaka we are open until 20:00, Tuesday to Saturday. The last appointment time differs by location, so please ask us when you send your dates.</p>
+
+  <h3 class="faq-q">What if I&rsquo;m running late, or can&rsquo;t make it?</h3>
+  <p class="faq-a">Please let us know by Instagram DM as soon as you can. Changes and cancellations are accepted up to 24 hours before your appointment. A same-day cancellation or no-show is charged 100% of the planned service, and an appointment is cancelled automatically if we haven&rsquo;t heard from you 15 minutes after the start time. Please also see the notes on our <a href="https://takahair-bridge.github.io/bridge-menu/" target="_blank" rel="noopener">Menu page</a>.</p>
+
+  <p class="faq-group">Services &amp; prices</p>
+  <h3 class="faq-q">Do you offer bleach, highlights, or balayage?</h3>
+  <p class="faq-a">Yes &mdash; these are offered separately from the menu on this page. Please feel free to send us a message on Instagram DM for a consultation.</p>
+
+  <h3 class="faq-q">I&rsquo;m not sure how to explain what I want. What should I do?</h3>
+  <p class="faq-a">Before you book, you can <a href="https://takahair-bridge.github.io/hair-in-japan/" target="_blank" rel="noopener">answer a few questions about your hair</a> &mdash; free, about 3 minutes, and nothing is saved. At the end, a message is written for you. You can send it to us, or to any salon in Japan.</p>
+
+  <h3 class="faq-q">What is &ldquo;ultra-fine bubble care&rdquo;?</h3>
+  <p class="faq-a">A Japanese technique that uses ultra-fine carbonated bubbles to gently lift away buildup from the scalp and remove unnecessary residue from the hair. It helps keep your scalp clean and your hair in a healthy condition.</p>
+
   <h3 class="faq-q">How can I pay?</h3>
   <p class="faq-a">Cash, credit cards, and Alipay. Prices are in Japanese yen.</p>
+
+  <h3 class="faq-q">Can I see prices in my own currency?</h3>
+  <p class="faq-a">Prices are in Japanese yen, and payment is in yen. On this page you can switch the display to your currency as a guide.</p>
 </div>
 
 <script type="application/ld+json">
@@ -755,12 +820,20 @@ body{
  "@type": "FAQPage",
  "mainEntity": [
   {"@type":"Question","name":"Is bridge an English-speaking hair salon in Osaka?","acceptedAnswer":{"@type":"Answer","text":"Yes. bridge is a one-on-one hair salon in Kitahama, Osaka, and English is fine from consultation to finish."}},
-  {"@type":"Question","name":"How do I book?","acceptedAnswer":{"@type":"Answer","text":"Send your travel dates by Instagram DM (@takahair_bridge). Booking in advance is required, and we'll reply with a time that fits your trip."}},
   {"@type":"Question","name":"Is it really one-on-one?","acceptedAnswer":{"@type":"Answer","text":"Yes. One guest at a time, up to five guests a day."}},
   {"@type":"Question","name":"How long does a haircut take?","acceptedAnswer":{"@type":"Answer","text":"About 1 hour 30 minutes for a cut (including blow-dry). About 2 hours 30 minutes for a cut and single-process color or root touch-up. Highlights and other color work take longer — please ask us by DM."}},
   {"@type":"Question","name":"Where is the salon, and how do I get there?","acceptedAnswer":{"@type":"Answer","text":"Oban Building 2F, 2-5-10 Koraibashi, Chuo-ku, Osaka 541-0043 (inside re:cloud). About 5 minutes on foot from Yodoyabashi Station (淀屋橋駅) and Kitahama Station (北浜駅)."}},
   {"@type":"Question","name":"What are your opening hours?","acceptedAnswer":{"@type":"Answer","text":"Tuesday to Saturday, 10:00–20:00. Closed on Sundays and Mondays."}},
-  {"@type":"Question","name":"How can I pay?","acceptedAnswer":{"@type":"Answer","text":"Cash, credit cards, and Alipay. Prices are in Japanese yen."}}
+  {"@type":"Question","name":"How do I book?","acceptedAnswer":{"@type":"Answer","text":"Send your travel dates by Instagram DM (@takahair_bridge). Booking in advance is required, and we’ll reply with a time that fits your trip."}},
+  {"@type":"Question","name":"Can I walk in without a reservation?","acceptedAnswer":{"@type":"Answer","text":"bridge is by appointment only, and we welcome one guest at a time. Please send your travel dates by Instagram DM (@takahair_bridge) before you come."}},
+  {"@type":"Question","name":"How far in advance should I book?","acceptedAnswer":{"@type":"Answer","text":"Same-day requests are welcome when a time is open. If you can, a message by the day before is a great help."}},
+  {"@type":"Question","name":"Can I come in the evening?","acceptedAnswer":{"@type":"Answer","text":"In Osaka we are open until 20:00, Tuesday to Saturday. The last appointment time differs by location, so please ask us when you send your dates."}},
+  {"@type":"Question","name":"What if I’m running late, or can’t make it?","acceptedAnswer":{"@type":"Answer","text":"Please let us know by Instagram DM as soon as you can. Changes and cancellations are accepted up to 24 hours before your appointment. A same-day cancellation or no-show is charged 100% of the planned service, and an appointment is cancelled automatically if we haven’t heard from you 15 minutes after the start time. Please also see the notes on our Menu page."}},
+  {"@type":"Question","name":"Do you offer bleach, highlights, or balayage?","acceptedAnswer":{"@type":"Answer","text":"Yes — these are offered separately from the menu on this page. Please feel free to send us a message on Instagram DM for a consultation."}},
+  {"@type":"Question","name":"I’m not sure how to explain what I want. What should I do?","acceptedAnswer":{"@type":"Answer","text":"Before you book, you can answer a few questions about your hair — free, about 3 minutes, and nothing is saved. At the end, a message is written for you. You can send it to us, or to any salon in Japan."}},
+  {"@type":"Question","name":"What is “ultra-fine bubble care”?","acceptedAnswer":{"@type":"Answer","text":"A Japanese technique that uses ultra-fine carbonated bubbles to gently lift away buildup from the scalp and remove unnecessary residue from the hair. It helps keep your scalp clean and your hair in a healthy condition."}},
+  {"@type":"Question","name":"How can I pay?","acceptedAnswer":{"@type":"Answer","text":"Cash, credit cards, and Alipay. Prices are in Japanese yen."}},
+  {"@type":"Question","name":"Can I see prices in my own currency?","acceptedAnswer":{"@type":"Answer","text":"Prices are in Japanese yen, and payment is in yen. On this page you can switch the display to your currency as a guide."}}
  ]
 }
 </script>
