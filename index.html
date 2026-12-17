@@ -1,17 +1,16 @@
 <!DOCTYPE html>
+<!-- bridge-oversea v2 (2026-12-17)：題・説明／Living in Japan 6問／予約の箱（City・Menu・コピーして DM か LINE）／いつも出る1行／縮毛矯正のみ／og を1つに／経路 gbp_tokyo -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Your Visit to Japan | bridge hair salon, Kitahama Osaka</title>
-<meta name="description" content="An English-friendly hair salon in Kitahama, Osaka. Cut, color, deep treatment, and a short head spa — one guest at a time, one stylist, no rush. Reservation by Instagram DM.">
-<meta property="og:title" content="For Your Visit to Japan | bridge hair salon, Osaka">
-<meta property="og:description" content="One guest at a time. A one-on-one hair salon in Kitahama, Osaka — cut, color, deep treatment and a short head spa. English OK.">
+<title>English-speaking hair salon in Osaka | bridge, Kitahama</title>
+<meta name="description" content="A one-on-one, English-speaking hair salon in Kitahama, Osaka, for visitors and people living in Kansai. By appointment only. Book by Instagram DM or LINE.">
 
 <link rel="canonical" href="https://takahair-bridge.github.io/bridge-oversea/">
 <meta name="robots" content="index, follow">
-<meta property="og:title" content="For Your Visit to Japan ｜ bridge hair salon, Kitahama Osaka">
-<meta property="og:description" content="Menu, prices and how to book at a one-on-one salon in Kitahama, Osaka. English OK.">
+<meta property="og:title" content="English-speaking hair salon in Osaka | bridge, Kitahama">
+<meta property="og:description" content="A one-on-one, English-speaking hair salon in Kitahama, Osaka, for visitors and people living in Kansai. By appointment only. Book by Instagram DM or LINE.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://takahair-bridge.github.io/bridge-oversea/">
 <meta property="og:image" content="https://takahair-bridge.github.io/bridge-lp/DSC_7587_Original.jpg">
@@ -465,18 +464,43 @@ body{
 .tokyo-band{ display:none; background:#2b241e; color:#f3ece2; text-align:center; padding:12px 18px; font-size:.9rem; line-height:1.7; letter-spacing:.01em; }
 .tokyo-band a{ color:#f3ece2; border-bottom:1px solid rgba(243,236,226,.5); text-decoration:none; }
 .tokyo-band.on{ display:block; }
+.base-line{ background:var(--bg3); color:var(--ink2); text-align:center; padding:10px 18px; font-size:.86rem; line-height:1.7; letter-spacing:.01em; }
+.base-line.off{ display:none; }
+#book{ scroll-margin-top:76px; }
+.bk{ max-width:680px; margin:0 auto; padding:.8rem 1.2rem 1.2rem; }
+.bk-box{ background:var(--white); border:1px solid var(--rule); padding:1.6rem 1.5rem 1.5rem; }
+.bk-lab{ font-family:'Jost','Helvetica Neue',sans-serif; font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:var(--brown); margin:0 0 .5rem; }
+.bk-row{ margin:0 0 1.2rem; }
+.bk-city{ display:flex; gap:.6rem; flex-wrap:wrap; }
+.bk-city button{ font:inherit; font-size:.9rem; color:var(--ink2); background:transparent; border:1px solid rgba(107,79,58,.3); padding:.55rem 1.1rem; cursor:pointer; min-height:44px; -webkit-appearance:none; appearance:none; border-radius:0; }
+.bk-city button.on{ background:var(--brown); color:var(--white); border-color:var(--brown); }
+.bk-menu{ font:inherit; font-size:16px; color:var(--ink); background:var(--white); border:1px solid rgba(107,79,58,.3); padding:.6rem .7rem; width:100%; min-height:44px; border-radius:0; }
+.bk-opt{ display:flex; align-items:center; gap:.5rem; margin-top:.7rem; font-size:.9rem; color:var(--ink2); }
+.bk-opt input{ width:18px; height:18px; accent-color:var(--brown); }
+.bk-msg{ white-space:pre-wrap; word-break:break-word; -webkit-user-select:all; user-select:all; font-family:inherit; font-size:.92rem; line-height:1.8; color:var(--ink); background:var(--bg2); border-left:3px solid var(--gold); padding:1rem 1.1rem; margin:0 0 1.2rem; }
+.bk-btns{ display:flex; gap:.7rem; flex-wrap:wrap; }
+.bk-btn{ flex:1 1 220px; display:inline-flex; align-items:center; justify-content:center; text-align:center; text-decoration:none; background:var(--ink); color:var(--white); padding:15px 14px; font-size:12px; letter-spacing:.16em; text-transform:uppercase; min-height:48px; transition:background .3s ease; }
+.bk-btn:hover{ background:var(--brown); }
+.bk-btn.ln{ background:transparent; color:var(--ink); border:1px solid var(--ink); }
+.bk-btn.ln:hover{ background:var(--ink); color:var(--white); }
+.bk-note{ font-size:.9rem; line-height:1.8; color:var(--ink2); margin:1rem 0 0; }
+.bk-done{ font-size:.86rem; color:var(--brown); margin:.5rem 0 0; min-height:1.4em; }
+.bk-else{ max-width:680px; margin:0 auto; padding:.2rem 1.4rem 1rem; font-size:.9rem; line-height:1.8; color:var(--ink2); }
+.bk-else a{ color:var(--brown); text-decoration:none; border-bottom:1px solid rgba(107,79,58,.3); }
 </style>
 </head>
 <body>
 
 <!-- TOKYO BAND (2027-01-15〜02-08 だけ自動で出る・?preview=tokyo で確認) -->
-<div class="tokyo-band" id="tokyoBand">In Tokyo Jan 29 &ndash; Feb 8 (Ginza on weekdays, Jiyugaoka on weekends) &mdash; <a href="https://www.instagram.com/takahair_bridge/" target="_blank" rel="noopener">message us on Instagram</a>.</div>
+<div class="base-line" id="baseLine">Based in Osaka. In Tokyo about ten days every two months<span id="baseNext"> &mdash; next: Jan 29 &ndash; Feb 8</span>.</div>
+<div class="tokyo-band" id="tokyoBand">In Tokyo Jan 29 &ndash; Feb 8 (Ginza on weekdays, Jiyugaoka on weekends) &mdash; <a href="https://ig.me/m/takahair_bridge" target="_blank" rel="noopener">message us on Instagram</a>.</div>
 <script>
 (function(){
   try{
     var now=Date.now(), from=Date.parse('2027-01-15T00:00:00+09:00'), to=Date.parse('2027-02-09T00:00:00+09:00');
     var pv=/[?&]preview=tokyo\b/.test(location.search);
-    if(pv || (now>=from && now<to)) document.getElementById('tokyoBand').className='tokyo-band on';
+    if(pv || (now>=from && now<to)){ document.getElementById('tokyoBand').className='tokyo-band on'; document.getElementById('baseLine').className='base-line off'; }
+    if(now>=to){ var bn=document.getElementById('baseNext'); if(bn) bn.style.display='none'; }
   }catch(e){}
 })();
 </script>
@@ -572,10 +596,7 @@ body{
     </div>
     <div class="card-rule"></div>
     <p class="card-desc">If you're looking to color your entire hair, a full color application is available. Bleach, highlights, and balayage services are offered separately — feel free to reach out for a consultation.</p>
-    <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" target="_blank" class="card-book">
-      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-      Book via Instagram
-    </a>
+    <a href="#book" class="card-book" data-bkmenu="Hair cut + Whole head color (one make) + Ultra fine bubble care">Book this menu</a>
   </div>
 
   <!-- Roots touch up -->
@@ -588,10 +609,7 @@ body{
     </div>
     <div class="card-rule"></div>
     <p class="card-desc">For color services, root touch-ups are available for new growth within 5 cm from the scalp. Please note that bleach is not included in this option.</p>
-    <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" target="_blank" class="card-book">
-      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-      Book via Instagram
-    </a>
+    <a href="#book" class="card-book" data-bkmenu="Hair cut + Roots touch up + Ultra fine bubble care">Book this menu</a>
   </div>
 
   <!-- Head massage set -->
@@ -604,10 +622,7 @@ body{
     </div>
     <div class="card-rule"></div>
     <p class="card-desc">From scalp to ends — a treatment that resets everything. Ultra-fine bubbles lift away buildup, the massage releases tension, and the deep conditioning restores what daily life takes away. You'll leave feeling the difference.</p>
-    <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" target="_blank" class="card-book">
-      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-      Book via Instagram
-    </a>
+    <a href="#book" class="card-book" data-bkmenu="Head massage + Ultra fine bubble care + Blow dry + Deep Treatment">Book this menu</a>
   </div>
 
   <!-- SIGNATURE -->
@@ -621,10 +636,7 @@ body{
     </div>
     <div class="card-rule"></div>
     <p class="card-desc">For when you&rsquo;d like a little more than a haircut. A precision cut, a short head massage to release the tension of travel, and ultra-fine bubbles that leave your scalp clean and light.</p>
-    <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" target="_blank" class="card-book">
-      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-      Book via Instagram
-    </a>
+    <a href="#book" class="card-book" data-bkmenu="Hair cut + Head massage (15 min) + Ultra fine bubble care">Book this menu</a>
   </div>
 
   <!-- Hair cut -->
@@ -638,10 +650,7 @@ body{
     </div>
     <div class="card-rule"></div>
     <p class="card-desc">Haircuts are crafted using precision-focused Japanese methods, paired with insights gained from international experience, to create a design that truly fits your individual style and lifestyle.</p>
-    <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" target="_blank" class="card-book">
-      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-      Book via Instagram
-    </a>
+    <a href="#book" class="card-book" data-bkmenu="Hair cut + Ultra fine bubble care">Book this menu</a>
   </div>
 
   <!-- Shampoo -->
@@ -654,10 +663,20 @@ body{
     </div>
     <div class="card-rule"></div>
     <p class="card-desc">We use a unique Japanese technique that utilises ultra-fine carbonated bubbles to gently lift away buildup from the scalp and remove unnecessary residue from the hair. This helps keep your scalp clean and your hair in a healthy condition.</p>
-    <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" target="_blank" class="card-book">
-      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-      Book via Instagram
-    </a>
+    <a href="#book" class="card-book" data-bkmenu="Shampoo + Blow dry + Ultra fine bubble care">Book this menu</a>
+  </div>
+
+  <!-- Japanese straightening (2026-12-17) -->
+  <div class="card reveal">
+    <h2 class="card-name">Japanese straightening only <span class="gloss">(haircut not included)</span></h2>
+    <div class="card-price-row">
+      <span class="card-price" data-jpy="25300">¥25,300</span>
+      <span class="card-price-unit">yen</span>
+      <span class="card-cx" id="cx-6"></span>
+    </div>
+    <div class="card-rule"></div>
+    <p class="card-desc">Shampoo and blow-dry included. About 3 hours. Advance booking only.</p>
+    <a href="#book" class="card-book" data-bkmenu="Japanese straightening only (haircut not included)">Book this menu</a>
   </div>
 
 </div>
@@ -675,14 +694,11 @@ body{
     <div class="card-price-row">
       <span class="card-price" data-jpy="7700">+¥7,700</span>
       <span class="card-price-unit">yen</span>
-      <span class="card-cx" id="cx-6"></span>
+      <span class="card-cx" id="cx-7"></span>
     </div>
     <div class="card-rule"></div>
     <p class="card-desc">A Japanese deep conditioning treatment that works from within — restoring moisture, softness, and the kind of finish you'll want to touch again and again.</p>
-    <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" target="_blank" class="card-book">
-      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-      Add to booking
-    </a>
+    <a href="#book" class="card-book" data-bkopt="1">Add to booking</a>
   </div>
 </div>
 
@@ -694,12 +710,78 @@ body{
       Additional treatments and options are available.<br>
       Please check our Instagram for the latest details.
     </div>
-    <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" class="ig-btn" target="_blank" aria-label="Instagram">
+    <a href="https://www.instagram.com/takahair_bridge/" class="ig-btn" target="_blank" aria-label="Instagram">
       <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
     </a>
   </div>
 </div>
 
+
+<!-- BOOK (v2 2026-12-17 / 予約の箱：City と Menu を選ぶ → コピーして DM か LINE) -->
+<div class="sec-head reveal" id="book">
+  <div class="sec-label">Book</div>
+</div>
+<div class="bk reveal">
+  <div class="bk-box">
+    <div class="bk-row">
+      <p class="bk-lab">City</p>
+      <div class="bk-city" id="bkCity">
+        <button type="button" class="on" data-city="Osaka (Kitahama)">Osaka (Kitahama)</button>
+        <button type="button" data-city="Tokyo">Tokyo</button>
+      </div>
+    </div>
+    <div class="bk-row">
+      <p class="bk-lab">Menu</p>
+      <select class="bk-menu" id="bkMenu" aria-label="Menu"><option>Hair cut + Whole head color (one make) + Ultra fine bubble care</option><option>Hair cut + Roots touch up + Ultra fine bubble care</option><option>Head massage + Ultra fine bubble care + Blow dry + Deep Treatment</option><option>Hair cut + Head massage (15 min) + Ultra fine bubble care</option><option selected>Hair cut + Ultra fine bubble care</option><option>Shampoo + Blow dry + Ultra fine bubble care</option><option>Japanese straightening only (haircut not included)</option></select>
+      <label class="bk-opt"><input type="checkbox" id="bkOpt"> + Deep Treatment (option)</label>
+    </div>
+    <pre class="bk-msg" id="bkMsg"></pre>
+    <div class="bk-btns">
+      <a class="bk-btn" id="bkIg" href="https://ig.me/m/takahair_bridge" target="_blank" rel="noopener" data-track="instagram">Copy &amp; open Instagram DM</a>
+      <a class="bk-btn ln" id="bkLn" href="https://lin.ee/KR1qGTc" target="_blank" rel="noopener" data-track="line">Copy &amp; open LINE</a>
+    </div>
+    <p class="bk-done" id="bkDone" aria-live="polite"></p>
+    <p class="bk-note">Paste it into the chat, add your dates, and send.</p>
+  </div>
+</div>
+<p class="bk-else reveal"><a href="https://takahair-bridge.github.io/hair-in-japan/" target="_blank" rel="noopener">Booking somewhere else in Japan? Use this message, free.</a></p>
+<script>
+(function(){
+  var city='Osaka (Kitahama)', sel=document.getElementById('bkMenu'), opt=document.getElementById('bkOpt'), box=document.getElementById('bkMsg'), done=document.getElementById('bkDone');
+  if(!sel||!box) return;
+  function msg(){
+    var m=sel.value; if(opt.checked && m.indexOf('Deep Treatment')<0) m+=' + Deep Treatment';
+    return "Hello TAKA \u2014 I'd like to book at bridge.\nCity: "+city+"\nMenu: "+m+"\nDates I'm in Japan (or: I live in Japan):\nDay and time I'd like:\nGuests: 1\nI'll send a photo of my hair in the next message.";
+  }
+  function draw(){ box.textContent=msg(); done.textContent=''; }
+  function copy(t){
+    var ok=false;
+    try{ var ta=document.createElement('textarea'); ta.value=t; ta.setAttribute('readonly',''); ta.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,t.length); ok=document.execCommand('copy'); document.body.removeChild(ta); }catch(e){}
+    try{ if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(function(){},function(){}); ok=true; } }catch(e){}
+    return ok;
+  }
+  document.getElementById('bkCity').addEventListener('click',function(ev){
+    var b=ev.target.closest?ev.target.closest('button[data-city]'):null; if(!b) return;
+    city=b.getAttribute('data-city');
+    this.querySelectorAll('button').forEach(function(x){ x.className=(x===b)?'on':''; });
+    draw();
+  });
+  sel.addEventListener('change',draw); opt.addEventListener('change',draw);
+  ['bkIg','bkLn'].forEach(function(id){
+    document.getElementById(id).addEventListener('click',function(){
+      done.textContent = copy(msg()) ? 'Copied.' : 'Press and hold the message above to copy it.';
+    });
+  });
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest?ev.target.closest('a[data-bkmenu],a[data-bkopt]'):null; if(!a) return;
+    var m=a.getAttribute('data-bkmenu');
+    if(m){ for(var i=0;i<sel.options.length;i++){ if(sel.options[i].value===m){ sel.selectedIndex=i; break; } } }
+    if(a.getAttribute('data-bkopt')) opt.checked=true;
+    draw();
+  });
+  draw();
+})();
+</script>
 
 <!-- GUEST VOICES (Google reviews, original text, initials only) -->
 <div class="sec-head reveal">
@@ -749,7 +831,7 @@ body{
   </div>
   <div class="wte-item">
     <h3 class="wte-h">Tell us your travel dates.</h3>
-    <p class="wte-p">Send us a message on <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" target="_blank" rel="noopener">Instagram (@takahair_bridge)</a> with your dates &mdash; we&rsquo;ll find your time for a Japanese hair experience.</p>
+    <p class="wte-p">Send us a message on <a href="https://ig.me/m/takahair_bridge" target="_blank" rel="noopener">Instagram (@takahair_bridge)</a> with your dates &mdash; we&rsquo;ll find your time for a Japanese hair experience.</p>
   </div>
   <div class="wte-item">
     <h3 class="wte-h">Please arrive on time.</h3>
@@ -782,11 +864,11 @@ body{
   <p class="faq-a">Tuesday to Saturday, 10:00&ndash;20:00. Closed on Sundays and Mondays.</p>
 
   <p class="faq-group">Booking</p>
-  <h3 class="faq-q">How do I book?</h3>
-  <p class="faq-a">Send your travel dates by Instagram DM (@takahair_bridge). Booking in advance is required, and we&rsquo;ll reply with a time that fits your trip.</p>
+  <h3 class="faq-q">How do I book? Do I need to call, or speak Japanese?</h3>
+  <p class="faq-a">No call, and no Japanese needed. Send one message in English on Instagram (@takahair_bridge) or LINE with three things: Osaka or Tokyo, the menu you&rsquo;d like, and your dates &mdash; or tell us you live in Japan. TAKA reads and answers every message himself. Booking in advance is required.</p>
 
   <h3 class="faq-q">Can I walk in without a reservation?</h3>
-  <p class="faq-a">bridge is by appointment only, and we welcome one guest at a time. Please send your travel dates by Instagram DM (@takahair_bridge) before you come.</p>
+  <p class="faq-a">bridge is by appointment only, and we welcome one guest at a time. Please message us on Instagram (@takahair_bridge) or LINE before you come.</p>
 
   <h3 class="faq-q">How far in advance should I book?</h3>
   <p class="faq-a">Same-day requests are welcome when a time is open. If you can, a message by the day before is a great help.</p>
@@ -812,6 +894,25 @@ body{
 
   <h3 class="faq-q">Can I see prices in my own currency?</h3>
   <p class="faq-a">Prices are in Japanese yen, and payment is in yen. On this page you can switch the display to your currency as a guide.</p>
+
+  <p class="faq-group">Living in Japan &mdash; Osaka, Kyoto, Kobe, Nara</p>
+  <h3 class="faq-q">I live in Japan. Is bridge for residents too, or mainly for visitors?</h3>
+  <p class="faq-a">For both. Guests who live in Osaka, Kyoto, Kobe and Nara are welcome, with the same menu and the same prices as on this page. You don&rsquo;t need to book your next visit before you leave &mdash; message us whenever the time feels right.</p>
+
+  <h3 class="faq-q">I&rsquo;m nervous about getting my hair cut in Japan. What is a first visit like?</h3>
+  <p class="faq-a">Unhurried. bridge welcomes one guest at a time, up to five a day, and TAKA is with you from the first conversation to the finish. We start by talking, in English, about your hair and what you&rsquo;d like &mdash; photos help. A cut takes about 1 hour 30 minutes, including the blow-dry. Menus and prices are listed on this page, and you can pay by cash or credit card.</p>
+
+  <h3 class="faq-q">Do you have experience with fine, blonde or European hair?</h3>
+  <p class="faq-a">TAKA worked at a salon in New York from 2015 to 2022, seeing more than 1,500 guests a year. Please send a photo of your hair by Instagram DM first. We&rsquo;ll tell you honestly what we can do, and what we can&rsquo;t, before you book.</p>
+
+  <h3 class="faq-q">Can I keep up my blonde, highlights or balayage in Osaka?</h3>
+  <p class="faq-a">Yes. Highlights, balayage and bleach colour are available at bridge. They are planned and priced separately from the menu on this page, so please send photos first &mdash; your hair now, and the colour you&rsquo;d like. We set a date once the plan is clear. Colour takes longer than a cut, so please choose a day with time to spare.</p>
+
+  <h3 class="faq-q">Is bridge easy to reach from Kyoto, Kobe or Nara?</h3>
+  <p class="faq-a">Yes &mdash; each is within about an hour by train. From Kyoto, the Keihan limited express runs from Gion-Shijo to Kitahama and Yodoyabashi in about 50 minutes, with no change. From Kobe-Sannomiya, it is about 30 minutes to Osaka-Umeda, then one stop on the Midosuji line to Yodoyabashi. From Kintetsu-Nara, it is about 40 minutes to Osaka-Namba, then three stops on the Midosuji line. The salon is about 5 minutes on foot from either station.</p>
+
+  <h3 class="faq-q">I&rsquo;m in Tokyo. Can I see TAKA there?</h3>
+  <p class="faq-a">Yes. TAKA works in Tokyo for about ten days every two months &mdash; Ginza on weekdays, Jiyugaoka on weekends. The next dates are shown at the top of this page, and the menu is the same as in Osaka. Please write &ldquo;Tokyo&rdquo; in your first message, so we look at the right calendar. If our dates don&rsquo;t fit yours, tell us &mdash; we may be able to introduce a stylist we trust.</p>
 </div>
 
 <script type="application/ld+json">
@@ -824,8 +925,8 @@ body{
   {"@type":"Question","name":"How long does a haircut take?","acceptedAnswer":{"@type":"Answer","text":"About 1 hour 30 minutes for a cut (including blow-dry). About 2 hours 30 minutes for a cut and single-process color or root touch-up. Highlights and other color work take longer — please ask us by DM."}},
   {"@type":"Question","name":"Where is the salon, and how do I get there?","acceptedAnswer":{"@type":"Answer","text":"Oban Building 2F, 2-5-10 Koraibashi, Chuo-ku, Osaka 541-0043 (inside re:cloud). About 5 minutes on foot from Yodoyabashi Station (淀屋橋駅) and Kitahama Station (北浜駅)."}},
   {"@type":"Question","name":"What are your opening hours?","acceptedAnswer":{"@type":"Answer","text":"Tuesday to Saturday, 10:00–20:00. Closed on Sundays and Mondays."}},
-  {"@type":"Question","name":"How do I book?","acceptedAnswer":{"@type":"Answer","text":"Send your travel dates by Instagram DM (@takahair_bridge). Booking in advance is required, and we’ll reply with a time that fits your trip."}},
-  {"@type":"Question","name":"Can I walk in without a reservation?","acceptedAnswer":{"@type":"Answer","text":"bridge is by appointment only, and we welcome one guest at a time. Please send your travel dates by Instagram DM (@takahair_bridge) before you come."}},
+  {"@type":"Question","name":"How do I book? Do I need to call, or speak Japanese?","acceptedAnswer":{"@type":"Answer","text":"No call, and no Japanese needed. Send one message in English on Instagram (@takahair_bridge) or LINE with three things: Osaka or Tokyo, the menu you’d like, and your dates — or tell us you live in Japan. TAKA reads and answers every message himself. Booking in advance is required."}},
+  {"@type":"Question","name":"Can I walk in without a reservation?","acceptedAnswer":{"@type":"Answer","text":"bridge is by appointment only, and we welcome one guest at a time. Please message us on Instagram (@takahair_bridge) or LINE before you come."}},
   {"@type":"Question","name":"How far in advance should I book?","acceptedAnswer":{"@type":"Answer","text":"Same-day requests are welcome when a time is open. If you can, a message by the day before is a great help."}},
   {"@type":"Question","name":"Can I come in the evening?","acceptedAnswer":{"@type":"Answer","text":"In Osaka we are open until 20:00, Tuesday to Saturday. The last appointment time differs by location, so please ask us when you send your dates."}},
   {"@type":"Question","name":"What if I’m running late, or can’t make it?","acceptedAnswer":{"@type":"Answer","text":"Please let us know by Instagram DM as soon as you can. Changes and cancellations are accepted up to 24 hours before your appointment. A same-day cancellation or no-show is charged 100% of the planned service, and an appointment is cancelled automatically if we haven’t heard from you 15 minutes after the start time. Please also see the notes on our Menu page."}},
@@ -833,7 +934,13 @@ body{
   {"@type":"Question","name":"I’m not sure how to explain what I want. What should I do?","acceptedAnswer":{"@type":"Answer","text":"Before you book, you can answer a few questions about your hair — free, about 3 minutes, and nothing is saved. At the end, a message is written for you. You can send it to us, or to any salon in Japan."}},
   {"@type":"Question","name":"What is “ultra-fine bubble care”?","acceptedAnswer":{"@type":"Answer","text":"A Japanese technique that uses ultra-fine carbonated bubbles to gently lift away buildup from the scalp and remove unnecessary residue from the hair. It helps keep your scalp clean and your hair in a healthy condition."}},
   {"@type":"Question","name":"How can I pay?","acceptedAnswer":{"@type":"Answer","text":"Cash, credit cards, and Alipay. Prices are in Japanese yen."}},
-  {"@type":"Question","name":"Can I see prices in my own currency?","acceptedAnswer":{"@type":"Answer","text":"Prices are in Japanese yen, and payment is in yen. On this page you can switch the display to your currency as a guide."}}
+  {"@type":"Question","name":"Can I see prices in my own currency?","acceptedAnswer":{"@type":"Answer","text":"Prices are in Japanese yen, and payment is in yen. On this page you can switch the display to your currency as a guide."}},
+  {"@type":"Question","name":"I live in Japan. Is bridge for residents too, or mainly for visitors?","acceptedAnswer":{"@type":"Answer","text":"For both. Guests who live in Osaka, Kyoto, Kobe and Nara are welcome, with the same menu and the same prices as on this page. You don’t need to book your next visit before you leave — message us whenever the time feels right."}},
+  {"@type":"Question","name":"I’m nervous about getting my hair cut in Japan. What is a first visit like?","acceptedAnswer":{"@type":"Answer","text":"Unhurried. bridge welcomes one guest at a time, up to five a day, and TAKA is with you from the first conversation to the finish. We start by talking, in English, about your hair and what you’d like — photos help. A cut takes about 1 hour 30 minutes, including the blow-dry. Menus and prices are listed on this page, and you can pay by cash or credit card."}},
+  {"@type":"Question","name":"Do you have experience with fine, blonde or European hair?","acceptedAnswer":{"@type":"Answer","text":"TAKA worked at a salon in New York from 2015 to 2022, seeing more than 1,500 guests a year. Please send a photo of your hair by Instagram DM first. We’ll tell you honestly what we can do, and what we can’t, before you book."}},
+  {"@type":"Question","name":"Can I keep up my blonde, highlights or balayage in Osaka?","acceptedAnswer":{"@type":"Answer","text":"Yes. Highlights, balayage and bleach colour are available at bridge. They are planned and priced separately from the menu on this page, so please send photos first — your hair now, and the colour you’d like. We set a date once the plan is clear. Colour takes longer than a cut, so please choose a day with time to spare."}},
+  {"@type":"Question","name":"Is bridge easy to reach from Kyoto, Kobe or Nara?","acceptedAnswer":{"@type":"Answer","text":"Yes — each is within about an hour by train. From Kyoto, the Keihan limited express runs from Gion-Shijo to Kitahama and Yodoyabashi in about 50 minutes, with no change. From Kobe-Sannomiya, it is about 30 minutes to Osaka-Umeda, then one stop on the Midosuji line to Yodoyabashi. From Kintetsu-Nara, it is about 40 minutes to Osaka-Namba, then three stops on the Midosuji line. The salon is about 5 minutes on foot from either station."}},
+  {"@type":"Question","name":"I’m in Tokyo. Can I see TAKA there?","acceptedAnswer":{"@type":"Answer","text":"Yes. TAKA works in Tokyo for about ten days every two months — Ginza on weekdays, Jiyugaoka on weekends. The next dates are shown at the top of this page, and the menu is the same as in Osaka. Please write “Tokyo” in your first message, so we look at the right calendar. If our dates don’t fit yours, tell us — we may be able to introduce a stylist we trust."}}
  ]
 }
 </script>
@@ -861,7 +968,7 @@ body{
     we're always happy to hear from you via Instagram DM.
   </p>
   <div class="ft-btn-wrap">
-    <a href="https://www.instagram.com/takahair_bridge/?utm_source=qr" target="_blank" class="ft-btn-ig">
+    <a href="https://ig.me/m/takahair_bridge" target="_blank" rel="noopener" class="ft-btn-ig">
       <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
       Contact via Instagram
     </a>
@@ -1001,7 +1108,7 @@ window._br=function(nav,ft){
 (function(){
   var EXEC = 'https://script.google.com/macros/s/AKfycbxBv2a450pD_4AqkjQgt2dwyST-xzV5Anq69es8MFdb_ZRB94M74NuemP36KD0QKX95/exec';
   var PAGE = 'oversea';
-  var OK   = ['instagram','tiktok','google','hub','oversea','line','recloud','sign','direct','test','other'];
+  var OK   = ['instagram','tiktok','google','gbp_tokyo','hub','oversea','line','recloud','sign','direct','test','other'];   // 2026-12-17 gbp_tokyo（東京の Google プロフィール・hub と同じ）
 
   function src(){
     try{
@@ -1049,7 +1156,7 @@ window._br=function(nav,ft){
     if(h.indexOf('bridge-menu') > -1) return 'menu';
     if(h.indexOf('lin.ee') > -1 || h.indexOf('line.me') > -1) return 'line';
     if(h.indexOf('g.page') > -1 || h.indexOf('google.com/maps') > -1 || h.indexOf('maps.app') > -1) return 'google';
-    if(h.indexOf('instagram.com') > -1) return 'instagram';
+    if(h.indexOf('instagram.com') > -1 || h.indexOf('ig.me') > -1) return 'instagram';
     if(h.indexOf('bridge-products') > -1) return 'products';
     if(h.indexOf('bridge-place') > -1) return 'place';
     if(h.indexOf('step2') > -1 || h.indexOf('step3') > -1) return 'next';
